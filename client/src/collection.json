@@ -1,0 +1,120 @@
+[
+  {
+    "name": "9 PM Rebel",
+    "brand": "Afnan",
+    "gender": "Unisex",
+    "images": [
+      "/catalogue/9pm-rebel.jpg",
+      "/catalogue/rebel-box.jpg"
+    ],
+    "description": "Tart pineapple and mandarin over cedar and caramel.",
+    "bottle": "100 ml · LKR 17,000 · Enquire via WhatsApp",
+    "price": 3000,
+    "sale": null,
+    "saleThrough": ""
+  },
+  {
+    "name": "Mayar",
+    "brand": "Lattafa",
+    "gender": "Women",
+    "images": [
+      "/catalogue/mayar.jpg",
+      "/catalogue/mayar-box.jpg"
+    ],
+    "description": "A juicy lychee opening with a delicate floral heart.",
+    "bottle": "100 ml · LKR 12,500 · Enquire via WhatsApp",
+    "price": 2350,
+    "sale": null,
+    "saleThrough": ""
+  },
+  {
+    "name": "Khamrah",
+    "brand": "Lattafa",
+    "gender": "Unisex",
+    "images": [
+      "/catalogue/khamrah.jpg"
+    ],
+    "description": "Warm cinnamon and dates with a rich praline heart.",
+    "bottle": "100 ml · LKR 14,000 · Enquire via WhatsApp",
+    "price": 2700,
+    "sale": null,
+    "saleThrough": ""
+  },
+  {
+    "name": "9 PM Elixir",
+    "brand": "Afnan",
+    "gender": "Unisex",
+    "images": [
+      "/catalogue/9pm-elixir.jpg"
+    ],
+    "description": "A spicy opening gives way to leather and soft vanilla.",
+    "bottle": "100 ml · LKR 17,000 · Enquire via WhatsApp",
+    "price": 3000,
+    "sale": null,
+    "saleThrough": ""
+  },
+  {
+    "name": "Freeze In Flames",
+    "brand": "RiiFFS",
+    "gender": "Unisex",
+    "images": [
+      "/catalogue/freeze-in-flames.jpg"
+    ],
+    "description": "Cool mint and bright berries settle into a warm cedar finish.",
+    "bottle": "100 ml · LKR 16,000 · Enquire via WhatsApp",
+    "price": 2700,
+    "sale": null,
+    "saleThrough": ""
+  },
+  {
+    "name": "Vulcan Bleu",
+    "brand": "French Avenue",
+    "gender": "Unspecified",
+    "images": [
+      "/catalogue/vulcan-bleu.jpg"
+    ],
+    "description": "The turquoise French Avenue edition in a travel spray.",
+    "bottle": "100 ml · LKR 17,000 · Enquire via WhatsApp",
+    "price": 2900,
+    "sale": null,
+    "saleThrough": ""
+  },
+  {
+    "name": "Club de Nuit Woman",
+    "brand": "Armaf",
+    "gender": "Women",
+    "images": [
+      "/catalogue/club-de-nuit-woman.jpg"
+    ],
+    "description": "A bright citrus and peach opening with a rose and jasmine heart.",
+    "bottle": "105 ml · LKR 16,500 · Enquire via WhatsApp",
+    "price": 2500,
+    "sale": null,
+    "saleThrough": ""
+  },
+  {
+    "name": "Sugar Mallow Pink Cloud",
+    "brand": "Atralia",
+    "gender": "Women",
+    "images": [
+      "/catalogue/pink-cloud.jpg"
+    ],
+    "description": "A soft fruit and floral blend with strawberry, orange blossom and caramel.",
+    "bottle": "100 ml · LKR 15,000 · Enquire via WhatsApp",
+    "price": 2250,
+    "sale": null,
+    "saleThrough": ""
+  },
+  {
+    "name": "Christmas Discovery Trio",
+    "brand": "Milora Essence",
+    "gender": "Unisex",
+    "images": [
+      "/catalogue/christmas-trio.jpg"
+    ],
+    "description": "Three 10 ml sprays of French Avenue Vulcan Bleu, Lattafa Khamrah and Afnan 9 PM Elixir. One of each.",
+    "price": 7000,
+    "sale": 6500,
+    "saleThrough": "2026-12-25"
+  }
+]

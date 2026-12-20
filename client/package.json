@@ -1,0 +1,32 @@
+{
+  "name": "milora-client",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "^5.3.1",
+    "@fontsource/playfair-display": "^5.3.1",
+    "@hookform/resolvers": "^7.0.24",
+    "@reduxjs/toolkit": "^2",
+    "axios": "^1",
+    "dompurify": "^3.5.2",
+    "framer-motion": "^15.0.3",
+    "lucide-react": "^1.94.0",
+    "papaparse": "^5.7.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.94.0",
+    "react-redux": "^9",
+    "react-router-dom": "^7.18.8",
+    "recharts": "^3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5",
+    "vite": "^6.4.6"
+  }
+}

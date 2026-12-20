@@ -1,0 +1,17 @@
+{
+  "name": "milora-essence",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently 'npm run dev --prefix client' 'npm run dev --prefix server'",
+    "build": "npm run build --prefix client",
+    "test": "node --test server/tests/*.js",
+    "seed": "npm run seed --prefix server",
+    "admin": "npm run admin --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.5",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3"
+  }
+}
